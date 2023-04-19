@@ -1,2 +1,2 @@
-
-este é meu caderno de aprendizado em python
+# caderno python
+print("olá mundo")
