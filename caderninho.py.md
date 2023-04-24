@@ -21,4 +21,4 @@ python
 
 Para sair do prompt do python digite:
 
-exit()
+exit``()
