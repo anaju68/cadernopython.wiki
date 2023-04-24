@@ -22,4 +22,4 @@ Para sair do prompt do python digite:
 
 `exit()`
 
-identação no python (TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação(TAB)
+identação no python (TAB) significa um bloco de código, em outras linguagens de programação é representado como essas chaves {},em python usa-se a identação(TAB)
