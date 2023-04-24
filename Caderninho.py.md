@@ -2,7 +2,7 @@
 # 1- Olá mundo 
 exemplo de código em python:
 
-`'print("olá mundo")'`
+`print("olá mundo")`
 
 Nenhum sistema operacional Windows ou interpretador Python deve ser instalado para que possa ser utilizado, nos sistemas operacionais derivados de Linux na sua maioria já vem com o interpretador Python instalado por padrão, no macOS também. Para saber se o interpretador Python está instalado e qual sua versão utilize o comando a seguir:
 
