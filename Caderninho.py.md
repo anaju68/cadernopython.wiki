@@ -21,3 +21,5 @@ Para entrar no prompt do python digite python:
 Para sair do prompt do python digite:
 
 `exit()`
+
+identação no python (TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação(TAB)
