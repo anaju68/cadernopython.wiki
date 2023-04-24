@@ -1,6 +1,5 @@
 # caderno python
-# OLÁ MUNDO
-
+# 1- Olá mundo 
 exemplo de código em python:
 
 `'print("olá mundo")'`
