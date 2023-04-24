@@ -1,5 +1,5 @@
 # caderno python
-# olá mundo
+# OLÁ MUNDO
 
 exemplo de código em python:
 
