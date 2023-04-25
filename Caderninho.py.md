@@ -25,6 +25,7 @@ Para sair do prompt do python digite:
 identação no python (TAB) significa um bloco de código, em outras linguagens de programação é representado como essas chaves { },em python usa-se a identação(TAB)
 # 2 - Exercícios de programação
 1.1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números
+
 https://github.com/anaju68/cadernopython/blob/main/multiplicador.py
 
 2.2 - Faça um programa que pergunte ao usuário sua idade, o programa responda se ele é de maior ou menor de idade
