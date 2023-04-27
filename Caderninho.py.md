@@ -42,6 +42,8 @@ R:
 
 3.2 - Como feito para instalar e criar um novo jogo no RENPY?
 
+R:
+
 3.3 - Qual o comando para criar um novo personagem?
 
 R:
