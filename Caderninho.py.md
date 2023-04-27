@@ -43,7 +43,8 @@ R:Ren'Py é um mecanismo de novela visual - usado por milhares de criadores de t
 
 3.2 - Como feito para instalar e criar um novo jogo no RENPY?
 
-R:Para o usuario estar fazendo a instalação do Ren'py,será necessário ir até o [site do jogo](https://www.renpy.org/) e realizar o download do software e sendo assim, será possível criar um novo projeto através do editor instalado.
+R:Para o usuario estar fazendo a instalação do Ren'py,será necessário ir até o [site do jogo](https://www.renpy.org/) e realizar o download do software e sendo assim, podendo criar um novo projeto 
+ com editor instalado.
 
 Depois de baixar o Ren'Py, você deseja extraí-lo e executá-lo.
 
