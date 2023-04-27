@@ -41,3 +41,11 @@ Perguntas:
 R:
 
 3.2 - Como feito para instalar e criar um novo jogo no RENPY?
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R:
+
+3.4 - Como exibir a fala do personagem?
+
+R:
