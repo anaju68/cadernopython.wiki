@@ -43,7 +43,7 @@ R:Ren'Py é um mecanismo de novela visual - usado por milhares de criadores de t
 
 3.2 - Como feito para instalar e criar um novo jogo no RENPY?
 
-R:Para realizar a instalação do Ren'py, é necessário acessar o [site do jogo](https://www.renpy.org/) e realizar o processo de download do software e então, será possível criar um novo projeto através do editor instalado.
+R:Para o usuario estar fazendo a instalação do Ren'py,será necessário ir até o [site do jogo](https://www.renpy.org/) e realizar o download do software e sendo assim, será possível criar um novo projeto através do editor instalado.
 
 Depois de baixar o Ren'Py, você deseja extraí-lo e executá-lo.
 
@@ -56,7 +56,10 @@ O iniciador solicitará um nome de projeto. Como "A pergunta" já foi respondida
 
 3.3 - Qual o comando para criar um novo personagem?
 
-R:
+R: sendo colocado a função do `Define`, criando uma variável do personagem que deseja, e sendo assim pode dar um nome para esse personagem, utilizando a função `Character()` para o nomear.
+
+define s = `Character`("nome do seu personagem")
+define m = `Character`("nome do personagem")
 
 3.4 - Como exibir a fala do personagem?
 
