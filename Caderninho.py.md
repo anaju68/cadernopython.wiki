@@ -36,12 +36,12 @@ https://github.com/anaju68/cadernopython/commit/fa11f20aedde6210d4daeda94b6a22f1
 
 Perguntas:
 
-3.1 - O que é RENPY?
+3.1 - **O que é RENPY?**
 
 R:Ren'Py é um mecanismo de novela visual - usado por milhares de criadores de todo o mundo - que ajuda você a usar palavras, imagens e sons para contar histórias interativas que rodam em computadores e dispositivos móveis. Podem ser romances visuais e jogos de simulação de vida. A linguagem de script fácil de aprender permite que qualquer pessoa escreva romances visuais grandes com eficiência, enquanto seu script Python é suficiente para jogos de simulação complexos.
 
 
-3.2 - Como feito para instalar e criar um novo jogo no RENPY?
+3.2 - **Como feito para instalar e criar um novo jogo no RENPY?**
 
 R:Para o usuario estar fazendo a instalação do Ren'py,será necessário ir até o [site do jogo](https://www.renpy.org/) e realizar o download do software e sendo assim, podendo criar um novo projeto 
  com editor instalado.
@@ -55,14 +55,14 @@ Crie um novo projeto escolhendo "Criar novo projeto" no iniciador.
 O iniciador solicitará um nome de projeto. Como "A pergunta" já foi respondida, você deve inserir algo diferente, como "Minha pergunta" e digitar enter.
 
 
-3.3 - Qual o comando para criar um novo personagem?
+3.3 - **Qual o comando para criar um novo personagem?**
 
 R: sendo colocado a função do `Define`, criando uma variável do personagem que deseja, e sendo assim pode dar um nome para esse personagem, utilizando a função `Character()` para o nomear.
 
 define s = `Character`("nome do seu personagem")
 define m = `Character`("nome do personagem")
 
-3.4 - Como exibir a fala do personagem?
+3.4 - **Como exibir a fala do personagem?**
 
 R:é preciso anunciar qual personagem vai falar usando o comando:
 
