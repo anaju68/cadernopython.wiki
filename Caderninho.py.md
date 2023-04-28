@@ -68,3 +68,5 @@ R:é preciso anunciar qual personagem vai falar usando o comando:
 
 show nome do personagem
 em seguida digite o "`Character`" que define o personagem e na mesma linha escreva dentro de aspas a fala
+
+`"And so, we become a visual novel creating` duo."
