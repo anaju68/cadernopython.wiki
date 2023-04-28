@@ -70,3 +70,32 @@ show nome do personagem
 em seguida digite o "`Character`" que define o personagem e na mesma linha escreva dentro de aspas a fala
 
 `"And so, we become a visual novel creating` duo."
+
+
+# 4 - Menu interativo RENPY
+**4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:**
+
+R: A menu declaração permite apresentar uma escolha ao jogador:
+
+s "Claro, mas o que é um "romance visual?""
+
+menu:
+
+`"It's a videogame.":`
+    `jump game`
+
+`"It's an interactive book.":`
+    `jump book`
+label game:
+
+`m "It's a kind of videogame you can play on your computer or a console."`
+
+`jump marry`
+label book:
+
+`m "It's like an interactive book that you can read on a computer or a console."`
+
+`jump marry`
+label marry:
+
+`"And so, we become a visual novel creating` duo."
