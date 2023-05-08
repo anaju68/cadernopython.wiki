@@ -103,7 +103,7 @@ label marry:
 # 5 - Exercícios Python
 5.1 - **Faça um programa que pergunte o nome do usuário e responda o usuário com: Seja bem vindo[nome do usuário].**
 
-r: 
+r: https://github.com/anaju68/cadernopython/blob/main/bem%20vindo.py
 
 `nome=input("Qual seu nome?")`
 
