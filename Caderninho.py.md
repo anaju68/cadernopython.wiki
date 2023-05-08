@@ -111,6 +111,8 @@ r: https://github.com/anaju68/cadernopython/blob/main/bem%20vindo.py
 
 5.2 - **Faça um Programa que peça a temperatura em graus Fahrenheit, transforme e mostre a temperatura em graus Celsius.**
 
+R: https://github.com/anaju68/cadernopython/blob/main/fahrenheit.py
+
 C = 5 * ((F-32) / 9).
 
 5.3 - **Faça um programa que peça para o usuário digite uma letra e verifique se a letra é vogal ou consoante**
