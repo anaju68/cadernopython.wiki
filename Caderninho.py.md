@@ -113,6 +113,6 @@ r: https://github.com/anaju68/cadernopython/blob/main/bem%20vindo.py
 
 R: https://github.com/anaju68/cadernopython/blob/main/fahrenheit.py
 
-C = 5 * ((F-32) / 9).
+`C = 5 * ((F-32) / 9).`
 
 5.3 - **Faça um programa que peça para o usuário digite uma letra e verifique se a letra é vogal ou consoante**
