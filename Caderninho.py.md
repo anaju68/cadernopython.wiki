@@ -118,3 +118,15 @@ R: https://github.com/anaju68/cadernopython/blob/main/fahrenheit.py
 5.3 - **Faça um programa que peça para o usuário digite uma letra e verifique se a letra é vogal ou consoante**
 
 R:https://github.com/anaju68/cadernopython/blob/main/seravogal.py
+
+`letrinha=input("Digite uma letra:\n")`
+`if letrinha=="a":`
+    `print("Você digitou uma vogal")`
+`elif letrinha=="e":`
+    `print("Você digitou uma vogal")`
+`elif letrinha=="i":`
+    `print("Você digitou uma vogal")`
+`elif letrinha=="o":`
+    `print("Você digitou uma vogal")`
+`else:`
+    `print("Você digitou uma consoante")`
